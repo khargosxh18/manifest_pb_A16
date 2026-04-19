@@ -90,7 +90,7 @@
     <project path="system/security" name="android_system_security" remote="PitchBlackRecoveryProject"/>
 
     <remove-project name="platform/system/vold" />
-    <project path="system/vold" name="android_system_vold" remote="PitchBlackRecoveryProject"/>
+    <project path="system/vold" name="khargosxh18/android_system_vold" remote="github"/>
 
     <!-- Common qcom repos -->
     <project name="android_device_qcom_common" path="device/qcom/common" remote="TeamWin" revision="android-12.1" />
