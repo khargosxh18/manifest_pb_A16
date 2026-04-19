@@ -17,7 +17,7 @@
 
     <!-- We need the PitchBlackRecoveryProject forks of these repos -->
     <remove-project name="platform/bootable/recovery"/>
-    <project path="bootable/recovery" name="android_bootable_recovery" remote="PitchBlackRecoveryProject"/>
+    <project path="bootable/recovery" name="khargosxh18/android_bootable_recovery" remote="github" revision="android-14.1" />
 
     <!-- Use PitchBlackRecoveryProject repos for full recovery compatibility -->
     <remove-project name="platform/build" />
@@ -105,6 +105,9 @@
     <project name="android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9" path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" groups="pdk,linux,arm" clone-depth="1" remote="LineageOS" revision="lineage-19.1" />
     <project name="android_prebuilts_gcc_linux-x86_x86_x86_64-linux-android-4.9" path="prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" groups="pdk,linux,x86" clone-depth="1" remote="LineageOS" revision="lineage-19.1" />
 
+    <!-- Include fake OMAPI for PBRP -->
+    <project path="external/se_omapi" name="khargosxh18/android_se_omapi" remote="github" revision="twrp-16.0" />
+    
     <!-- LAST: Remove unused projects for minimal manifest -->
     <include name="remove-minimal.xml"/>
 </manifest>
